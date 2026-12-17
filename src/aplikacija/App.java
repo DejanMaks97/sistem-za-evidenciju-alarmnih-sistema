@@ -186,7 +186,8 @@ btnSacuvaj.addActionListener(new ActionListener() {
         String opis = textAreaOpisRadova.getText().trim();
 
         // Provera obaveznih polja
-        if (naziv.isEmpty() || adresa.isEmpty() || opis.isEmpty()) {
+     // Provera obaveznih polja
+        if (!Validacija.proveriPodatke(naziv, adresa, opis)) {
             JOptionPane.showMessageDialog(frame,
                     "Polja sa zvezdicom* su obavezna!");
             return;
