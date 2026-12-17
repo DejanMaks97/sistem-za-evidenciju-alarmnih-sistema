@@ -1,0 +1,8 @@
+# Eclipse generated files
+bin/
+
+# Java compiled files
+*.class
+
+instalacije.db
+instalacije.txt
